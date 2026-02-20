@@ -1,4 +1,5 @@
 using Microsoft.EntityFrameworkCore;
+using TareasMVC.Entidades;
 namespace TareasMVC;
 
 public class ApplicationDBContext : DbContext
@@ -8,7 +9,5 @@ public class ApplicationDBContext : DbContext
         
     }
 
-    protected ApplicationDBContext()
-    {
-    }
+    public DbSet<Tarea> Tareas { get; set; }
 }
