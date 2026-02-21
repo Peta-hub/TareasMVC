@@ -17,6 +17,9 @@ obj/
 # Rider
 .idea/
 
+#Migrations
+migrations/
+
 # NuGet Packages
 *.nupkg
 *.snupkg
