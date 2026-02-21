@@ -9,5 +9,12 @@ public class ApplicationDBContext : DbContext
         
     }
 
+    protected override void OnModelCreating(ModelBuilder modelBuilder)
+    {
+        base.OnModelCreating(modelBuilder);
+
+        //modelBuilder.Entity<Tarea>().Property(t => t.Titulo).HasMaxLength(250).IsRequired();
+    }
+
     public DbSet<Tarea> Tareas { get; set; }
 }
